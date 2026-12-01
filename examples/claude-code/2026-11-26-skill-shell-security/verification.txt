@@ -1,0 +1,7 @@
+Local unit test only (Claude Code CLI is not installed in this environment).
+Control shell output: INLINE_DEMO_OK
+Hook stderr: Demo policy: inline shell commands disabled
+Hook exit code: 2
+JSON parse: PASS
+Shell syntax: PASS
+Claude Code integration: NOT RUN
